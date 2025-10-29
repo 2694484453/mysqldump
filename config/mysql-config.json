@@ -1,0 +1,12 @@
+[
+  {
+    "host": "mysql.gpg123.vip",
+    "port": 3306,
+    "username": "root",
+    "password": "xxx",
+    "databases": [
+      "cloud-server",
+      "demo"
+    ]
+  }
+]
